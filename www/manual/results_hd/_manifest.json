@@ -1,0 +1,142 @@
+{
+ "files": {
+  "data": [
+   "Data_Upload__QC_before_filtering.jpg",
+   "Data_Upload__feature_feature_relationships_plot.jpg",
+   "Data_Upload__spatial_feature_plot.jpg"
+  ],
+  "qc": [
+   "Quality_Control__QC_after_filtering_sample_based.jpg",
+   "Quality_Control__QC_after_filtering_group_based.jpg",
+   "Quality_Control__Spatial_plot_after_filtering.jpg",
+   "Quality_Control__Spatial_QC_local_outliers.jpg",
+   "Quality_Control__Bar_plot_sample_based.jpg"
+  ],
+  "norm": [
+   "Normalization_and_PCA__After_normalization_elbow_plot.jpg",
+   "Normalization_and_PCA__PCA_plot_sample_based.jpg",
+   "Normalization_and_PCA__PCA_plot_group_based.jpg",
+   "Normalization_and_PCA__After_normalization_PCA_heatmap.jpg"
+  ],
+  "cluster": [
+   "Clustering_and_UMAP__Cluster_plot.jpg",
+   "Clustering_and_UMAP__Condition_based_plot.jpg",
+   "Clustering_and_UMAP__Spatial_plot.jpg",
+   "Clustering_and_UMAP__Spatial_plot_split_by_clusters.jpg",
+   "Clustering_and_UMAP__Cluster_based_bar_plot.jpg",
+   "Clustering_and_UMAP__Condition_based_bar_plot.jpg"
+  ],
+  "markers": [
+   "Markers_and_DE__Heatmap_with_Top5_expressed_genes.jpg"
+  ],
+  "celltype": [
+   "Cell_Annotation__Dimplot_with_celltype.jpg",
+   "Cell_Annotation__Spatial_Dimplot_with_celltype.jpg",
+   "Cell_Annotation__Heatmap_with_top5_expressed_genes_by_celltype.jpg",
+   "Cell_Annotation__score_plot.jpg",
+   "Cell_Annotation__delta_distribution_plot.jpg"
+  ],
+  "geneplots": [
+   "Gene_Plots__Plots_for_top_or_selected_markers.jpg"
+  ],
+  "cond": [
+   "Condition_Comparison__Plots_for_top_selected_markers.jpg"
+  ],
+  "subcluster": [
+   "Subclustering_Cell_Selection__QC_for_the_selected_subclusters_with_spatial_image.jpg",
+   "Subclustering_Clustering_and_UMAP__Cluster_plot.jpg",
+   "Subclustering_Clustering_and_UMAP__Spatial_plot_split_by_clusters.jpg",
+   "Subclustering_Markers_and_DE__Heatmap_with_Top5_expressed_genes.jpg",
+   "Subclustering_Cell_Annotation__Dimplot_with_celltype.jpg",
+   "Subclustering_Cell_Annotation__Spatial_Dimplot_with_celltype.jpg",
+   "Subclustering_Condition_Comparison__Plots_for_top_selected_markers.jpg"
+  ],
+  "svg": [
+   "Spatial_Statistics__Top30_SVG_ranks.jpg",
+   "Spatial_Statistics__Top_SVG_maps.jpg"
+  ],
+  "domain": [
+   "Spatial_Domains__Spatial_domains_map.jpg",
+   "Spatial_Domains__Domain_composition.jpg",
+   "Spatial_Domains__Domain_markers_dotplot.jpg"
+  ],
+  "deconv": [
+   "Cell_Type_Deconvolution__Dominant_cell_type_map.jpg",
+   "Cell_Type_Deconvolution__Cell_type_weight_maps.jpg",
+   "Cell_Type_Deconvolution__Composition_per_cluster.jpg"
+  ],
+  "niche": [
+   "Neighborhoods_and_Niches__Niches_map.jpg",
+   "Neighborhoods_and_Niches__Niche_composition.jpg",
+   "Neighborhoods_and_Niches__Cell_type_colocalization.jpg"
+  ],
+  "region": [
+   "Region_and_Boundary_Analysis__Regions_map.jpg",
+   "Region_and_Boundary_Analysis__Volcano_plot.jpg",
+   "Region_and_Boundary_Analysis__Top_genes_dotplot.jpg"
+  ],
+  "dsp": [
+   "Differential_Spatial_Patterns__Top_genes_maps.jpg",
+   "Differential_Spatial_Patterns__Pseudobulk_by_domain_and_condition.jpg"
+  ],
+  "cnv": [
+   "Spatial_CNV__CNV_score_map.jpg",
+   "Spatial_CNV__CNV_clones_map.jpg",
+   "Spatial_CNV__CNV_profile_by_chromosome.jpg"
+  ],
+  "activity": [
+   "Pathway_and_TF_Activity__Activity_maps.jpg",
+   "Pathway_and_TF_Activity__Activity_per_group_heatmap.jpg"
+  ],
+  "gradient": [
+   "Spatial_Gradients__Distance_from_region_map.jpg",
+   "Spatial_Gradients__Gene_trends.jpg",
+   "Spatial_Gradients__Distance_bin_heatmap.jpg"
+  ],
+  "network": [
+   "Gene_Network__Cluster_based_correlation_network_plot.jpg",
+   "Gene_Network__Cluster_based_correlation_matrix_plot.jpg"
+  ],
+  "go": [
+   "GO_Enrichment__GO_terms_plot.jpg"
+  ],
+  "pathway": [
+   "Pathway_Analysis__Pathway_plot.jpg"
+  ],
+  "gsea": [
+   "GSEA__GSEA_plot.jpg"
+  ],
+  "cellchat": [
+   "Cell-Cell_Communication_Communication_Inference__Number_of_interactions_circle_plot.jpg",
+   "Cell-Cell_Communication_Communication_Inference__Interaction_weights_or_strength_circle_plot.jpg",
+   "Cell-Cell_Communication_Communication_Inference__Interactions_heatmap.jpg",
+   "Cell-Cell_Communication_Communication_Inference__Signaling_patterns.jpg",
+   "Cell-Cell_Communication_Communication_Inference__Communication_patterns.jpg",
+   "Cell-Cell_Communication_Selected_Pathway_Visualization__Selected_pathway_circle_plot.jpg",
+   "Cell-Cell_Communication_Selected_Pathway_Visualization__Interactions_spatial_plot.jpg",
+   "Cell-Cell_Communication_Selected_Pathway_Visualization__Bubble_plot.jpg"
+  ],
+  "traj": [
+   "Trajectory_and_Pseudotime_Analysis_Build_Trajectory__Trajectory_plot.jpg",
+   "Trajectory_and_Pseudotime_Analysis_Pseudotime_Ordering__Cells_in_pseudotime.jpg",
+   "Trajectory_and_Pseudotime_Analysis_Pseudotime_Ordering__Cells_ordered_by_Monocle3_pseudotime.jpg",
+   "Trajectory_and_Pseudotime_Analysis_Pseudotime_Feature_Analysis__Spatial_plot_with_pseudotime.jpg",
+   "Trajectory_and_Pseudotime_Analysis_Pseudotime_Gene_Plots__FeaturePlot_with_pseudotime_for_selected_genes.jpg",
+   "Trajectory_and_Pseudotime_Analysis_Pseudotime_Gene_Plots__FeaturePlot_with_pseudotime_for_selected_genes_with_spatial_images.jpg"
+  ],
+  "coexp": [
+   "Co-expression_Network_Analysis__Soft_power_threshold_plots.jpg",
+   "Co-expression_Network_Analysis__Module_ranked_by_eigengene_based_connectivity_kME.jpg",
+   "Co-expression_Network_Analysis__Module_feature_plots_with_spatial_image.jpg",
+   "Co-expression_Network_Analysis__Module_with_Seurat_dot_plot.jpg",
+   "Co-expression_Network_Analysis__UMAP_plot.jpg"
+  ],
+  "tf": [
+   "TF_Regulatory_Network_Analysis__Module_regulatory_network_plot_both.jpg",
+   "TF_Regulatory_Network_Analysis__Module_regulatory_network_plot_module_UMAP.jpg",
+   "TF_Regulatory_Network_Analysis_Selected_TF__Feature_plot_of_selected_TF_with_spatial_image.jpg",
+   "TF_Regulatory_Network_Analysis_Selected_TF__TF_network_plot_both.jpg",
+   "TF_Regulatory_Network_Analysis_Selected_TF__Top_target_genes_within_TF_regulons.jpg"
+  ]
+ }
+}
