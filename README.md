@@ -125,3 +125,7 @@ Jagadesan S, Guda C. VST-DAVis: an R Shiny application and web-browser for spati
 Sankarasubramanian Jagadesan and Babu Guda, University of Nebraska Medical Center. Part of [Gudalab-Rtools](https://www.gudalab-rtools.net).
 
 Questions and bug reports: please open an issue in this repository.
+
+## License
+
+This project is licensed under the GPL-3.0 License - see the [LICENSE](LICENSE)
